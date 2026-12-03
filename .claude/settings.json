@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__sketchup__get_version",
+      "mcp__sketchup__get_model_info",
+      "mcp__sketchup__list_components",
+      "mcp__sketchup__find_components",
+      "mcp__sketchup__get_component_info",
+      "mcp__sketchup__list_layers",
+      "mcp__sketchup__get_selection",
+      "mcp__sketchup__get_viewport_screenshot"
+    ]
+  }
+}
